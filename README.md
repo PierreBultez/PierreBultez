@@ -41,10 +41,8 @@ Qualité : Pest, PHPStan / Larastan, Pint, ShellCheck.
 |---|---|---|
 | [**antigravity-v2-linux-autoinstaller**](https://github.com/PierreBultez/antigravity-v2-linux-autoinstaller) | Installation et mise à jour automatique de Google Antigravity 2.0 sur Linux : téléchargements vérifiés, remplacement atomique, timer systemd, profil AppArmor, x86_64 et arm64. | Bash, systemd, CI |
 | [**Madame-Aiguille**](https://github.com/PierreBultez/Madame-Aiguille) | Boutique Magento 2.4 pour une créatrice : thème enfant Hyvä, trois modules maison, tunnel Luma personnalisé. | Magento 2, Hyvä, Tailwind |
-| [**kid-school**](https://github.com/PierreBultez/kid-school) | Plateforme de soutien scolaire alignée sur les programmes officiels, avec mini-jeux. | Laravel, Filament, Angular, PostgreSQL, PixiJS |
 | [**meche**](https://github.com/PierreBultez/meche) | Notes multiplateforme hors ligne, synchronisées par une API auto-hébergée. | Tauri 2 (Rust + Vue), Laravel |
 | [**cv-editor**](https://github.com/PierreBultez/cv-editor) | Éditeur de CV avec aperçu A4 en temps réel et partage par lien public. | Vue |
-| Ordo *(privé)* | Planification de production industrielle : moteur d'ordonnancement en TypeScript, porté depuis une macro VBA et couvert par des tests. | Nuxt 4, Drizzle, SQLite |
 
 ### Parcours
 
