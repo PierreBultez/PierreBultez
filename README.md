@@ -1,42 +1,55 @@
-## Hi there 👋
+## Pierre Bultez
 
-<!--
-**PierreBultez/PierreBultez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Développeur full-stack PHP / TypeScript, freelance dans le Vaucluse.**
+Je conçois, développe et exploite des applications web de bout en bout : architecture, code, tests, CI, serveur et mise en production.
 
-Here are some ideas to get you started:
+[pierrebultez.com](https://pierrebultez.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
 
-Bonjour, je m'appelle Pierre Bultez et je suis un développeur web autodidacte. Je recherche une opportunité de télétravail salarié ou freelance, dans le domaine du développement web, de la gestion de sites web et de l'e-commerce. Je manipule les outils Wordpress, Woocommerce, Magento et les serveurs Linux.
+### Ce que je fais
 
-J'ai une expérience variée et polyvalente dans le secteur du numérique. J'ai travaillé comme responsable technique chez UTOPYA, une entreprise spécialisée dans la vente de pièces détachées et d'outillage pour smartphones et tablettes. J'étais en charge de la gestion de projets, du sourcing, du support technique et de la mise en ligne de produits sur la plateforme Magento.
+- **Applications métier** sur Laravel, Livewire et Filament, ou Nuxt / Vue en TypeScript.
+- **E-commerce Magento 2** : thèmes Hyvä, modules sur mesure, tunnel de commande, déploiement par versions avec retour arrière.
+- **Infrastructure** : VPS Linux, Nginx, TLS, sauvegardes, supervision, déploiements automatisés.
+- **Méthode** : spécifications écrites avant le code, décisions tracées, tests et analyse statique dans la CI.
 
-J'ai également créé et géré le site web de Wendy's Diner, notre restaurant proposant des burgers faits maison et livrés à domicile. J'ai réalisé le site web avec WordPress, WooCommerce et Avada, et j'ai assuré la maintenance du serveur privé virtuel sous Ubuntu. J'ai aussi participé à l'élaboration des recettes de burgers et à la mise en place de la méthode HACCP pour garantir l'hygiène et la sécurité alimentaire.
+### Stack
 
-Avant cela, j'ai été réparateur de smartphones et de tablettes, d'abord en indépendant, puis en tant que team leader chez E.Leclerc. J'étais responsable de la prise en charge des clients, de l'établissement des devis, de la commande des pièces détachées, de la gestion du point de vente, de la formation de l'équipe et de la vente d'appareils neufs et d'accessoires.
+![PHP](https://img.shields.io/badge/PHP_8.5-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel_13-FF2D20?logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire_4-4E56A6?logo=livewire&logoColor=white)
+![Filament](https://img.shields.io/badge/Filament_5-F59E0B?logo=php&logoColor=white)
+![Magento](https://img.shields.io/badge/Magento_2-EE672F?logo=magento&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue_3-4FC08D?logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt_4-00DC82?logo=nuxt&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri_2-24C8DB?logo=tauri&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_4-06B6D4?logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-Je suis passionné par les nouvelles technologies et j'aime apprendre de nouvelles choses. J'ai des connaissances dans les outils et logiciels suivants : Ubuntu, Apache, PHP, MySQL, WordPress, WooCommerce, Avada, Magento, Adobe Photoshop, Adobe Illustrator, Apple Numbers, ClickUp, Trello, etc. Je suis également à l'aise avec le HTML, le CSS.
+Qualité : Pest, PHPStan / Larastan, Pint, ShellCheck.
 
-Je suis disponible immédiatement et je souhaite travailler à distance, solution dans laquelle je m'épanoui le plus. N'hésitez pas à me contacter si vous avez un projet qui correspond à mes compétences ou si vous souhaitez en savoir plus sur mon parcours. Je vous remercie de votre attention et j'espère avoir de vos nouvelles bientôt. 😊
+### Projets choisis
 
-*****
+| Projet | Description | Stack |
+|---|---|---|
+| [**antigravity-v2-linux-autoinstaller**](https://github.com/PierreBultez/antigravity-v2-linux-autoinstaller) | Installation et mise à jour automatique de Google Antigravity 2.0 sur Linux : téléchargements vérifiés, remplacement atomique, timer systemd, profil AppArmor, x86_64 et arm64. | Bash, systemd, CI |
+| [**Madame-Aiguille**](https://github.com/PierreBultez/Madame-Aiguille) | Boutique Magento 2.4 pour une créatrice : thème enfant Hyvä, trois modules maison, tunnel Luma personnalisé. | Magento 2, Hyvä, Tailwind |
+| [**kid-school**](https://github.com/PierreBultez/kid-school) | Plateforme de soutien scolaire alignée sur les programmes officiels, avec mini-jeux. | Laravel, Filament, Angular, PostgreSQL, PixiJS |
+| [**meche**](https://github.com/PierreBultez/meche) | Notes multiplateforme hors ligne, synchronisées par une API auto-hébergée. | Tauri 2 (Rust + Vue), Laravel |
+| [**cv-editor**](https://github.com/PierreBultez/cv-editor) | Éditeur de CV avec aperçu A4 en temps réel et partage par lien public. | Vue |
+| Ordo *(privé)* | Planification de production industrielle : moteur d'ordonnancement en TypeScript, porté depuis une macro VBA et couvert par des tests. | Nuxt 4, Drizzle, SQLite |
 
-Hello, my name is Pierre Bultez and I am a self-taught web developer. I am looking for a remote work opportunity, either salaried or freelance, in the field of web development, website management, and e-commerce. I am proficient with tools such as WordPress, WooCommerce, Magento, and Linux servers.
+### Parcours
 
-I have a varied and versatile experience in the digital sector. I worked as a technical manager at UTOPYA, a company specializing in the sale of spare parts and tools for smartphones and tablets. I was in charge of project management, sourcing, technical support, and uploading products on the Magento platform.
+Avant le développement, responsable technique e-commerce (catalogue Magento, gestion de projet) et chef d'équipe en réparation de smartphones. Ce passé terrain me sert à traduire un besoin métier en logiciel simple à utiliser.
 
-I also created and managed the website for Wendy's Diner, our restaurant offering homemade burgers delivered to your home. I developed the website using WordPress, WooCommerce, and Avada, and I maintained the virtual private server under Ubuntu. I also participated in the development of burger recipes and the implementation of the HACCP method to ensure food hygiene and safety.
+---
 
-Before that, I was a smartphone and tablet repair technician, first independently, then as a team leader at E.Leclerc. I was responsible for customer service, preparing quotes, ordering spare parts, managing the retail point, training the team, and selling new devices and accessories.
-
-I am passionate about new technologies and enjoy learning new things. I have knowledge of the following tools and software: Ubuntu, Apache, PHP, MySQL, WordPress, WooCommerce, Avada, Magento, Adobe Photoshop, Adobe Illustrator, Apple Numbers, ClickUp, Trello, etc. I am also comfortable with HTML and CSS.
-
-I am available immediately and I wish to work remotely, which is where I thrive the most. Do not hesitate to contact me if you have a project that matches my skills or if you want to know more about my background. Thank you for your attention and I hope to hear from you soon. 😊
+*Full-stack developer (PHP, TypeScript, Magento 2, Linux). Open to freelance and remote work.*
